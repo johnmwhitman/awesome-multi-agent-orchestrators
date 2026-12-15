@@ -1,19 +1,19 @@
 {
   "superset": {
-    "stars": 17428,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 17442,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "agent-teams": {
-    "stars": 2659,
-    "fetchedAt": "2026-12-14T12:06:40.182Z"
+    "stars": 2661,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "alfred": {
     "stars": 4,
     "fetchedAt": "2026-09-21T18:06:02.156Z"
   },
   "vibe-kanban": {
-    "stars": 28995,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 29002,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "parallel-code": {
     "stars": 1125,
@@ -24,40 +24,40 @@
     "fetchedAt": "2026-12-11T12:06:09.781Z"
   },
   "openhuman": {
-    "stars": 43175,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 43178,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "openswarm": {
     "stars": 824,
     "fetchedAt": "2026-12-15T00:10:52.994Z"
   },
   "agentrq": {
-    "stars": 1212,
-    "fetchedAt": "2026-12-13T12:06:07.626Z"
+    "stars": 1213,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "paperclip": {
-    "stars": 121925,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 122055,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "crewai": {
-    "stars": 61876,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 61899,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "squad": {
     "stars": 14,
     "fetchedAt": "2026-12-10T00:10:10.397Z"
   },
   "openclaw": {
-    "stars": 396186,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 396208,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "nanoclaw": {
-    "stars": 31281,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 31286,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "hermes": {
-    "stars": 272283,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 272602,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "sim": {
     "stars": 30318,
@@ -72,52 +72,52 @@
     "fetchedAt": "2026-12-11T00:10:12.995Z"
   },
   "dify": {
-    "stars": 163070,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 163099,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "flowise": {
-    "stars": 55616,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 55617,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "multica": {
-    "stars": 60452,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 60536,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "orca": {
-    "stars": 182874,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 184785,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "gastown": {
-    "stars": 19107,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 19111,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "swarmclaw": {
-    "stars": 727,
-    "fetchedAt": "2026-12-10T00:10:10.397Z"
+    "stars": 728,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "agno": {
-    "stars": 43501,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 43509,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "agent-office-suite": {
     "stars": 140,
     "fetchedAt": "2026-12-02T00:11:14.337Z"
   },
   "mastra": {
-    "stars": 30187,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 30198,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "openwork": {
-    "stars": 24777,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 24782,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "sandcastle": {
-    "stars": 9535,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 9538,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "oh-my-codex": {
-    "stars": 33930,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 33936,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "sidjua": {
     "stars": 26,
@@ -132,16 +132,16 @@
     "fetchedAt": "2026-12-15T00:10:52.994Z"
   },
   "agent-swarm": {
-    "stars": 1215,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 1217,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "the-perfect-orchestrator": {
     "stars": 1,
     "fetchedAt": "2026-09-20T04:24:58.521Z"
   },
   "agentlas-os": {
-    "stars": 1416,
-    "fetchedAt": "2026-12-14T12:06:40.182Z"
+    "stars": 1417,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "agon": {
     "stars": 58,
@@ -152,8 +152,8 @@
     "fetchedAt": "2026-11-20T00:08:25.381Z"
   },
   "orkas": {
-    "stars": 7438,
-    "fetchedAt": "2026-12-15T00:10:52.994Z"
+    "stars": 6626,
+    "fetchedAt": "2026-12-15T12:06:14.560Z"
   },
   "fractal": {
     "stars": 805,
